@@ -1,0 +1,9 @@
+age=10#c
+NamE="Aditi"#c
+1name="Diya"#w
+name1="Diya"#c
+@Name="Aditi"#w
+num_1=56#c
+num 1=78#w
+a="Aditi"#c
+print="Aditi"#w
